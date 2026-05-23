@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Homeboyz Barber Shop</title>
+  <!--css link-->
+  <link rel="stylesheet" href="assets/styles.css">
+  <!--bootstrap-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>Homeboyz Barber Shop</h1>
+    <p>Sharp cuts. Fresh style. Premium grooming experience.</p>
+  </header>
+
+  <!-- BOOKING FORM -->
+  <section class="booking">
+    <h2>Book Appointment</h2>
+
+    <form id="contactForm">
+
+      <input type="text" id="name" placeholder="Full Name" required>
+
+      <input type="tel" id="phoneNumber" placeholder="Phone Number" required>
+
+      <select id="service" required>
+        <option value="">Select Service</option>
+        <option>Haircut</option>
+        <option>Fade</option>
+        <option>Beard Trim</option>
+      </select>
+
+      <textarea id="message" placeholder="Message"></textarea>
+
+      <button type="submit">Send via WhatsApp</button>
+
+    </form>
+  </section>
+
+  <!-- SERVICES CARDS -->
+<section class="services">
+  <h2>Our Services</h2>
+
+  <div class="card-container">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1" alt="Haircut">
+      <h3>Haircut</h3>
+      <p>Sharp modern styles for all hair types.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186" alt="Fade Cut">
+      <h3>Fade Cut</h3>
+      <p>Clean fades with precision finishing.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388" alt="Beard Trim">
+      <h3>Beard Trim</h3>
+      <p>Perfect grooming for your beard style.</p>
+    </div>
+
+  </div>
+</section>
+</section>
+<section class="about-section">
+
+  <!-- TEXT SIDE -->
+  <div class="about-text">
+    <h2>About Homeboyz Barber Shop</h2>
+    <p>
+      Welcome to Homeboyz Barber Shop, where style meets precision.
+      We specialize in modern haircuts, clean fades, beard grooming,
+      and professional styling tailored for the modern gentleman.
+      Our barbers combine skill and creativity to ensure every client
+      leaves looking sharp, confident, and refreshed.
+    </p>
+  </div>
+
+  <!-- CAROUSEL SIDE -->
+  <div class="carousel">
+
+    <div class="slide active">
+      <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1" alt="Haircut">
+      <h3>Haircut</h3>
+    </div>
+
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186" alt="Fade">
+      <h3>Fade Cut</h3>
+    </div>
+
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388" alt="Beard">
+      <h3>Beard Trim</h3>
+    </div>
+
+  </div>
+
+</section>
+<!--script.js-->
+<script src="assets/scripts.js"></script>
+
+</body>
+</html>
